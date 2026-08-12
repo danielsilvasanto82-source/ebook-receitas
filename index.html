@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>40 Receitas Irresistíveis | Receita em Casa</title>
+
+    <meta name="description" content="40 receitas deliciosas e práticas para preparar em casa.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fffaf5;
+            color: #2d211c;
+            line-height: 1.6;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #4a281c, #8b4b32);
+            color: white;
+            padding: 70px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .brand {
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.1;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: #ffd39b;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #f5e6dc;
+            margin-bottom: 30px;
+        }
+
+        .cover {
+            width: 330px;
+            min-width: 280px;
+            height: 440px;
+            background: linear-gradient(145deg, #d79b63, #713a27);
+            border-radius: 12px;
+            box-shadow: 0 25px 60px rgba(0,0,0,.35);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            border: 5px solid rgba(255,255,255,.2);
+        }
+
+        .cover-small {
+            font-size: 15px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .cover h2 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            line-height: 1.05;
+            margin-bottom: 20px;
+        }
+
+        .cover p {
+            font-size: 17px;
+            color: white;
+        }
+
+        .button {
+            display: inline-block;
+            background: #e79a3b;
+            color: #fff;
+            padding: 18px 34px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 10px 25px rgba(0,0,0,.2);
+            transition: .2s;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            background: #f1aa4d;
+        }
+
+        .price {
+            margin-top: 18px;
+            font-size: 15px;
+            color: #f1ddd0;
+        }
+
+        section {
+            padding: 75px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #44271c;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 45px;
+            color: #6d5a50;
+            font-size: 18px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 32px 25px;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(70,40,20,.08);
+            text-align: center;
+        }
+
+        .icon {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #4a281c;
+        }
+
+        .card p {
+            color: #76655d;
+        }
+
+        .highlight {
+            background: #f3e4d7;
+        }
+
+        .recipes {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .recipe {
+            background: white;
+            padding: 18px 22px;
+            border-radius: 12px;
+            box-shadow: 0 5px 18px rgba(70,40,20,.06);
+        }
+
+        .recipe strong {
+            color: #6b3825;
+        }
+
+        .offer {
+            background: linear-gradient(135deg, #4a281c, #7b422d);
+            color: white;
+            text-align: center;
+        }
+
+        .offer h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .offer p {
+            color: #f1ddd0;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .offer-price {
+            font-size: 46px;
+            font-weight: bold;
+            margin: 10px 0 25px;
+        }
+
+        .security {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #ead7cb;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: #241712;
+            color: #cbbab0;
+            font-size: 14px;
+        }
+
+        @media (max-width: 800px) {
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .cover {
+                width: 280px;
+                height: 370px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .recipes {
+                grid-template-columns: 1fr;
+            }
+
+            .offer h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <div class="brand">
+                    🍴 RECEITA EM CASA
+                </div>
+
+                <h1>
+                    40 Receitas<br>
+                    <span>Irresistíveis</span>
+                </h1>
+
+                <p>
+                    Receitas deliciosas, práticas e fáceis de preparar
+                    para deixar seus momentos na cozinha ainda melhores.
+                </p>
+
+                <a href="#comprar" class="button">
+                    QUERO MEU EBOOK →
+                </a>
+
+                <div class="price">
+                    Acesso digital • PDF
+                </div>
+
+            </div>
+
+            <div class="cover">
+
+                <div class="cover-small">
+                    RECEITA EM CASA
+                </div>
+
+                <h2>
+                    40<br>
+                    RECEITAS<br>
+                    IRRESISTÍVEIS
+                </h2>
+
+                <p>
+                    Doces, salgados e receitas
+                    para preparar em casa
+                </p>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- BENEFÍCIOS -->
+    <section>
+        <div class="container">
+
+            <h2 class="section-title">
+                Por que você vai amar?
+            </h2>
+
+            <p class="section-subtitle">
+                Um ebook pensado para quem quer preparar receitas
+                gostosas sem complicação.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icon">👨‍🍳</div>
+                    <h3>Fácil de preparar</h3>
+                    <p>
+                        Receitas explicadas de maneira simples,
+                        para você conseguir preparar em casa.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">🍰</div>
+                    <h3>Receitas deliciosas</h3>
+                    <p>
+                        Uma seleção de receitas doces e salgadas
+                        para diferentes momentos.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">📱</div>
+                    <h3>Tenha sempre com você</h3>
+                    <p>
+                        Depois da compra, você recebe o ebook em
+                        formato PDF para acessar pelo celular.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- RECEITAS -->
+    <section class="highlight">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                O que você vai encontrar
+            </h2>
+
+            <p class="section-subtitle">
+                Algumas das delícias que podem fazer parte
+                do seu novo livro de receitas.
+            </p>
+
+            <div class="recipes">
+
+                <div class="recipe">
+                    🍝 <strong>Macarrão cremoso</strong><br>
+                    Uma receita prática e cheia de sabor.
+                </div>
+
+                <div class="recipe">
+                    🧀 <strong>Macarrão com queijo</strong><br>
+                    Cremoso, fácil e perfeito para qualquer ocasião.
+                </div>
+
+                <div class="recipe">
+                    🍫 <strong>Brownie de chocolate</strong><br>
+                    Uma sobremesa irresistível para os amantes de chocolate.
+                </div>
+
+                <div class="recipe">
+                    🥔 <strong>Batata crocante</strong><br>
+                    Simples de preparar e perfeita para acompanhar suas refeições.
+                </div>
+
+                <div class="recipe">
+                    🍗 <strong>Receitas práticas</strong><br>
+                    Opções para deixar o dia a dia muito mais saboroso.
+                </div>
+
+                <div class="recipe">
+                    🍮 <strong>Sobremesas deliciosas</strong><br>
+                    Doces para surpreender sua família e amigos.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OFERTA -->
+    <section class="offer" id="comprar">
+
+        <div class="container">
+
+            <h2>
+                Tenha as 40 receitas na sua cozinha
+            </h2>
+
+            <p>
+                Receba seu ebook digital e comece a preparar
+                receitas deliciosas em casa.
+            </p>
+
+            <div class="offer-price">
+                R$ XX,XX
+            </div>
+
+            <!-- MAIS TARDE VAMOS COLOCAR A URL DA PAGOU AQUI -->
+            <a href="#" class="button">
+                COMPRAR AGORA
+            </a>
+
+            <div class="security">
+                🔒 Pagamento seguro • 📱 Produto digital • ⚡ Acesso rápido
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        © 2026 Receita em Casa — Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
