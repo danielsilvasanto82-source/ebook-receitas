@@ -225,86 +225,68 @@
             color: #4d2b1f;
         }
 
-        /* CATEGORIES */
+        /* PRESENTATION */
 
-        .categories {
+        .presentation {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 25px;
-            max-width: 950px;
-            margin: auto;
+            gap: 35px;
+            align-items: center;
         }
 
-        .category {
-            background: white;
-            border-radius: 20px;
-            padding: 32px;
-            box-shadow: 0 10px 35px rgba(70,40,20,.08);
-        }
-
-        .category h3 {
+        .presentation-text h2 {
             font-family: Georgia, serif;
-            font-size: 27px;
-            color: #542d1e;
-            margin-bottom: 15px;
-        }
-
-        .category p {
-            color: #6e5a50;
+            color: #49271b;
+            font-size: 38px;
             margin-bottom: 18px;
         }
 
-        .recipe-list {
-            display: grid;
-            gap: 8px;
-        }
-
-        .recipe-item {
-            padding: 10px 12px;
-            border-radius: 8px;
-            background: #fff7f0;
-            font-size: 14px;
-        }
-
-        /* CONTENT PREVIEW */
-
-        .preview {
-            background: #fff;
-        }
-
-        .preview-box {
-            max-width: 900px;
-            margin: auto;
-            background: #f8eee6;
-            border-radius: 20px;
-            padding: 35px;
-            text-align: center;
-        }
-
-        .preview-box h3 {
-            font-family: Georgia, serif;
-            color: #542d1e;
-            font-size: 28px;
-            margin-bottom: 12px;
-        }
-
-        .preview-box p {
+        .presentation-text p {
             color: #6e5a50;
-            margin-bottom: 20px;
+            font-size: 17px;
+            margin-bottom: 15px;
         }
 
-        .mini-features {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
+        .check-list {
+            margin-top: 22px;
+            display: grid;
             gap: 12px;
         }
 
-        .mini {
+        .check {
             background: white;
-            padding: 10px 15px;
-            border-radius: 30px;
-            font-size: 14px;
+            border-radius: 12px;
+            padding: 14px 16px;
+            box-shadow: 0 5px 20px rgba(70,40,20,.06);
+            font-weight: bold;
+            color: #542d1e;
+        }
+
+        .presentation-card {
+            background: linear-gradient(145deg, #8a4c2d, #49271b);
+            color: white;
+            border-radius: 24px;
+            padding: 42px 30px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(70,40,20,.18);
+        }
+
+        .presentation-card .big-number {
+            font-family: Georgia, serif;
+            font-size: 82px;
+            line-height: 1;
+            color: #f4c77d;
+            font-weight: bold;
+        }
+
+        .presentation-card h3 {
+            font-family: Georgia, serif;
+            font-size: 27px;
+            margin: 12px 0;
+        }
+
+        .presentation-card p {
+            color: #ead8cd;
         }
 
         /* OFFER */
@@ -412,7 +394,7 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            .categories {
+            .presentation {
                 grid-template-columns: 1fr;
             }
         }
@@ -428,8 +410,8 @@
                 grid-template-columns: 1fr;
             }
 
-            .category {
-                padding: 24px;
+            .presentation-text h2 {
+                font-size: 32px;
             }
 
             .preview-box {
@@ -442,6 +424,7 @@
 <body>
 
     <!-- HERO -->
+
     <header class="hero">
 
         <div class="container hero-grid">
@@ -482,10 +465,12 @@
             <div class="book-wrap">
 
                 <div class="book">
+
                     <img
                         src="capa-receita-em-casa.png"
-                        alt="Capa do ebook Receita em Casa - 40 Receitas Irresistíveis"
+                        alt="Capa do ebook Receita em Casa"
                     >
+
                 </div>
 
             </div>
@@ -496,6 +481,7 @@
 
 
     <!-- INTRO -->
+
     <section>
 
         <div class="container">
@@ -513,39 +499,58 @@
             <div class="benefits">
 
                 <div class="benefit">
+
                     <div class="benefit-icon">📖</div>
+
                     <h3>40 receitas</h3>
+
                     <p>
                         Uma seleção completa de receitas
                         salgadas e doces.
                     </p>
+
                 </div>
 
+
                 <div class="benefit">
+
                     <div class="benefit-icon">🥟</div>
+
                     <h3>20 salgados</h3>
+
                     <p>
                         Opções para lanches, encontros
                         e diferentes momentos.
                     </p>
+
                 </div>
 
+
                 <div class="benefit">
+
                     <div class="benefit-icon">🍰</div>
+
                     <h3>20 doces</h3>
+
                     <p>
                         Doces e sobremesas para deixar
                         qualquer momento especial.
                     </p>
+
                 </div>
 
+
                 <div class="benefit">
+
                     <div class="benefit-icon">❤️</div>
+
                     <h3>Descomplicado</h3>
+
                     <p>
                         Receitas apresentadas de forma
                         simples e prática.
                     </p>
+
                 </div>
 
             </div>
@@ -556,6 +561,7 @@
 
 
     <!-- NUMBERS -->
+
     <section class="numbers-section">
 
         <div class="container">
@@ -572,18 +578,35 @@
             <div class="numbers">
 
                 <div class="number-box">
+
                     <span class="number">40</span>
-                    <strong>Receitas selecionadas</strong>
+
+                    <strong>
+                        Receitas selecionadas
+                    </strong>
+
                 </div>
 
-                <div class="number-box">
-                    <span class="number">20</span>
-                    <strong>Salgados</strong>
-                </div>
 
                 <div class="number-box">
+
                     <span class="number">20</span>
-                    <strong>Doces & Sobremesas</strong>
+
+                    <strong>
+                        Salgados
+                    </strong>
+
+                </div>
+
+
+                <div class="number-box">
+
+                    <span class="number">20</span>
+
+                    <strong>
+                        Doces & Sobremesas
+                    </strong>
+
                 </div>
 
             </div>
@@ -593,163 +616,67 @@
     </section>
 
 
-    <!-- RECEITAS -->
+    <!-- APRESENTAÇÃO -->
+
     <section>
 
-        <div class="container">
+        <div class="container presentation">
 
-            <h2 class="section-title">
-                Veja algumas das receitas
-            </h2>
+            <div class="presentation-text">
 
-            <p class="section-subtitle">
-                O ebook reúne receitas como estas:
-            </p>
+                <h2>
+                    Tudo o que você precisa para variar o cardápio
+                </h2>
 
-            <div class="categories">
+                <p>
+                    O Receita em Casa reúne uma seleção de
+                    preparos para quem quer cozinhar receitas
+                    gostosas sem transformar a cozinha em algo complicado.
+                </p>
 
-                <div class="category">
+                <p>
+                    São opções para diferentes momentos,
+                    reunindo salgados, doces e sobremesas em
+                    um único ebook.
+                </p>
 
-                    <h3>🥟 Salgados</h3>
+                <div class="check-list">
 
-                    <p>
-                        20 opções salgadas para diferentes
-                        ocasiões.
-                    </p>
-
-                    <div class="recipe-list">
-
-                        <div class="recipe-item">
-                            • Bolinho de Queijo Crocante
-                        </div>
-
-                        <div class="recipe-item">
-                            • Coxinha de Frango Fácil
-                        </div>
-
-                        <div class="recipe-item">
-                            • Enroladinho de Presunto e Queijo
-                        </div>
-
-                        <div class="recipe-item">
-                            • Pastelzinho de Forno
-                        </div>
-
-                        <div class="recipe-item">
-                            • Bolinho de Arroz com Queijo
-                        </div>
-
-                        <div class="recipe-item">
-                            • Mini Pizza de Pão de Forma
-                        </div>
-
-                        <div class="recipe-item">
-                            • Empadinha de Frango Simples
-                        </div>
-
-                        <div class="recipe-item">
-                            • Esfiha Aberta de Carne
-                        </div>
-
-                        <div class="recipe-item">
-                            • Pão de Queijo de Liquidificador
-                        </div>
-
-                        <div class="recipe-item">
-                            • E muito mais...
-                        </div>
-
+                    <div class="check">
+                        ✓ 40 receitas em um único lugar
                     </div>
 
-                </div>
+                    <div class="check">
+                        ✓ 20 opções salgadas
+                    </div>
 
+                    <div class="check">
+                        ✓ 20 doces e sobremesas
+                    </div>
 
-                <div class="category">
-
-                    <h3>🍰 Doces & Sobremesas</h3>
-
-                    <p>
-                        20 opções doces para adoçar
-                        qualquer momento.
-                    </p>
-
-                    <div class="recipe-list">
-
-                        <div class="recipe-item">
-                            • Brigadeiro de Chocolate
-                        </div>
-
-                        <div class="recipe-item">
-                            • Beijinho de Coco
-                        </div>
-
-                        <div class="recipe-item">
-                            • Mousse de Maracujá
-                        </div>
-
-                        <div class="recipe-item">
-                            • Mousse de Limão
-                        </div>
-
-                        <div class="recipe-item">
-                            • Pavê de Chocolate Fácil
-                        </div>
-
-                        <div class="recipe-item">
-                            • Pudim de Leite Condensado
-                        </div>
-
-                        <div class="recipe-item">
-                            • Brownie Fácil
-                        </div>
-
-                        <div class="recipe-item">
-                            • Banoffee Fácil
-                        </div>
-
-                        <div class="recipe-item">
-                            • Cheesecake de Morango
-                        </div>
-
-                        <div class="recipe-item">
-                            • E muito mais...
-                        </div>
-
+                    <div class="check">
+                        ✓ Ebook digital em PDF
                     </div>
 
                 </div>
 
             </div>
 
-        </div>
 
-    </section>
+            <div class="presentation-card">
 
-
-    <!-- SOBRE O EBOOK -->
-    <section class="preview">
-
-        <div class="container">
-
-            <div class="preview-box">
+                <div class="big-number">
+                    40
+                </div>
 
                 <h3>
-                    Feito para quem quer cozinhar sem complicação
+                    Receitas Irresistíveis
                 </h3>
 
                 <p>
-                    O ebook traz receitas selecionadas e orientações
-                    para você preparar cada receita com mais facilidade.
+                    Salgados, doces e sobremesas
+                    para você preparar em casa.
                 </p>
-
-                <div class="mini-features">
-
-                    <div class="mini">📋 Ingredientes</div>
-                    <div class="mini">👨‍🍳 Modo de preparo</div>
-                    <div class="mini">💡 Dicas</div>
-                    <div class="mini">📱 Formato PDF</div>
-
-                </div>
 
             </div>
 
@@ -759,6 +686,7 @@
 
 
     <!-- OFERTA -->
+
     <section class="offer" id="comprar">
 
         <div class="container">
@@ -777,12 +705,14 @@
                 POR APENAS
             </div>
 
-            <!-- TROCAREMOS PELO PREÇO REAL -->
+            <!-- COLOCAREMOS O PREÇO REAL AQUI -->
+
             <div class="price">
                 R$ XX,XX
             </div>
 
-            <!-- DEPOIS VAMOS COLOCAR A URL DA PAGOU AQUI -->
+            <!-- COLOCAREMOS O LINK DA PAGOU AQUI -->
+
             <a href="#" class="cta">
                 COMPRAR AGORA
             </a>
@@ -799,6 +729,7 @@
 
 
     <!-- FAQ -->
+
     <section>
 
         <div class="container">
@@ -810,33 +741,60 @@
             <div class="faq">
 
                 <details>
-                    <summary>O produto é físico?</summary>
+
+                    <summary>
+                        O produto é físico?
+                    </summary>
+
                     <p>
-                        Não. O produto é um ebook digital em formato PDF.
+                        Não. O produto é um ebook digital
+                        em formato PDF.
                     </p>
+
                 </details>
 
-                <details>
-                    <summary>Quantas receitas estão no ebook?</summary>
-                    <p>
-                        São 40 receitas: 20 salgados e 20 doces e sobremesas.
-                    </p>
-                </details>
 
                 <details>
-                    <summary>Como vou receber o ebook?</summary>
+
+                    <summary>
+                        Quantas receitas estão no ebook?
+                    </summary>
+
                     <p>
-                        Após a confirmação do pagamento, o acesso ao PDF
-                        será disponibilizado automaticamente.
+                        São 40 receitas: 20 salgados
+                        e 20 doces e sobremesas.
                     </p>
+
                 </details>
 
+
                 <details>
-                    <summary>Posso acessar pelo celular?</summary>
+
+                    <summary>
+                        Como vou receber o ebook?
+                    </summary>
+
                     <p>
-                        Sim. Por ser um PDF digital, você poderá acessá-lo
-                        pelo celular, tablet ou computador.
+                        Após a confirmação do pagamento,
+                        o acesso ao PDF será disponibilizado
+                        automaticamente.
                     </p>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Posso acessar pelo celular?
+                    </summary>
+
+                    <p>
+                        Sim. Por ser um PDF digital,
+                        você poderá acessá-lo pelo celular,
+                        tablet ou computador.
+                    </p>
+
                 </details>
 
             </div>
@@ -846,8 +804,12 @@
     </section>
 
 
+    <!-- FOOTER -->
+
     <footer>
+
         © 2026 Receita em Casa — Todos os direitos reservados.
+
     </footer>
 
 
